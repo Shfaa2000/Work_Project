@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرصة دخل متنامي</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body {
+            background: url('images/11.jpg') no-repeat center center/cover;
+            color: #fff;
+            position: relative;
+        }
+        body::before {
+            content:""; position:fixed; inset:0;
+            background: rgba(0,0,0,0.55);
+            z-index:-1;
+        }
+
+        /* Logo */
+        .logo {
+            width: 110px;
+            height: 110px;
+            margin: 20px auto;
+            border-radius: 50%;
+            background: linear-gradient(135deg,#00D1FF,#6A5BFF,#00FFA8);
+            display: flex; justify-content:center; align-items:center;
+            font-size: 42px; font-weight:bold; color:#fff;
+            box-shadow: 0 0 20px #00c3ff;
+        }
+
+        header h1 {
+            text-align:center; margin-bottom:10px; font-size:28px;
+        }
+        header p { text-align:center; margin-bottom:25px; font-size:17px; color:#d0f8ff; }
+
+        .section {
+            max-width: 900px; margin:40px auto;
+            background: rgba(255,255,255,0.08); padding:25px;
+            border-radius: 20px; backdrop-filter: blur(6px);
+            opacity: 0; transform: translateY(40px);
+            transition: all 1s ease-out;
+        }
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section h2 { text-align:center; margin-bottom:15px; color:#a5f7b2; }
+        .section h3 { margin-top:20px; margin-bottom:10px; color:#fff; }
+        .section p, .section ul { font-size:17px; line-height:1.8; }
+
+        .section ul { margin-left:20px; }
+        .section ul li { margin-bottom:8px; }
+
+        video {
+            width:100%; border-radius:15px; margin-top:15px; box-shadow: 0 0 25px rgba(0,255,200,0.4);
+        }
+
+        /* Floating button */
+        .float-btn {
+            position: fixed;
+            bottom: 25px; right: 25px;
+            background: linear-gradient(135deg,#00D1FF,#6A5BFF,#00FFA8);
+            color: #fff; padding: 15px 20px;
+            border-radius: 50px; font-weight:bold; font-size:16px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+            cursor:pointer; text-decoration:none;
+            z-index: 1000;
+            transition: transform .3s;
+        }
+        .float-btn:hover { transform: scale(1.1); }
+
+        @media (max-width:600px) {
+            .section { margin:20px 10px; padding:18px; }
+            .logo { width:90px; height:90px; font-size:32px; }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="logo">★</div>
+    <header>
+        <h1>فرصــة لبناء دخل متنامي ومستقبلك المالي</h1>
+        <p>ابدأ مشروعك الحر من الهاتف فقط واكتسب دخل مستمر ومتنامي</p>
+    </header>
+
+    <div class="section">
+        <h2>ما هو مشروعنا؟</h2>
+        <p>
+            هذا المشروع يمنحك فرصة لبناء دخل إضافي مستمر من الهاتف فقط.  
+            يعتمد على استهلاك منتجات صحية طبيعية ومشاركة الفكرة مع الآخرين.  
+            كل خطوة تتخذها تزيد من دخلك تدريجيًا، مع إمكانية نمو دخلك بشكل متصاعد.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>🎥 فيديو شرح الفكرة</h2>
+        <video class="autoVideo" src="images/work.mp4" playsinline muted></video>
+        <p>شاهد كيف تبدأ مشروعك خطوة بخطوة لبناء دخل مستمر.</p>
+    </div>
+
+    <div class="section">
+        <h2>🚀 قصص نجاح</h2>
+        <video class="autoVideo" src="images/work1.mp4" playsinline muted></video>
+        <p>اكتشف كيف استطاع الكثيرون تغيير حياتهم وزيادة دخلهم عبر هذا المشروع.</p>
+    </div>
+
+    <div class="section">
+        <h2>💡 لماذا هذا المشروع مختلف؟</h2>
+        <ul>
+            <li>✔ دخل متنامي مع توسع فريقك</li>
+            <li>✔ بدون رأس مال أو اشتراك</li>
+            <li>✔ منتجات صحية وطبيعية</li>
+            <li>✔ إمكانية العمل من أي مكان حول العالم</li>
+            <li>✔ دعم وتدريب مستمر للوصول للنتائج</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>📈 كيف يتطور دخلك؟</h2>
+        <ul>
+            <li>تتعلم الأساسيات خلال أول أسبوع.</li>
+            <li>تبدأ ببناء فريق صغير يعمل معك.</li>
+            <li>كل شخص ينضم ويستهلك منتجاته يساهم في زيادة نقاطك.</li>
+            <li>مع الوقت يرتفع دخلك تدريجيًا حتى مستويات ممتازة.</li>
+        </ul>
+    </div>
+
+    <!-- زر تفاعل -->
+    <a href="https://wa.me/212684828105" class="float-btn" target="_blank">ابدأ الآن</a>
+
+
+    <footer class="section">
+        <p style="text-align:center;">© 2025 – مشروع الدخل المتنامي</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // تشغيل الفيديو تلقائي عند الظهور
+        const videos = document.querySelectorAll(".autoVideo");
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting){
+                    entry.target.play();
+                } else {
+                    entry.target.pause();
+                }
+            });
+        }, { threshold: 0.5 });
+        videos.forEach(video => observer.observe(video));
+
+        // أنيميشن Slide Up + Fade-in للأقسام
+        const sections = document.querySelectorAll('.section');
+        const secObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting){
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.3 });
+        sections.forEach(sec => secObserver.observe(sec));
+    </script>
+
+</body>
+</html>
